@@ -1,0 +1,5 @@
+{
+  "name": "Interview Question Generator",
+  "description": "Generate basic, intermediate, and advanced interview questions for any role using AI.",
+  "requestFramePermissions": []
+}
